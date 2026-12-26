@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Allura&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #100f0e;
+  color: #f5eee4;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 85px;
+  background: #100f0e;
+  overflow: hidden;
+}
+
+.hero-content {
+  width: 47%;
+  padding: 65px 0 65px 6%;
+  z-index: 2;
+}
+
+.eyebrow {
+  font-size: 13px;
+  letter-spacing: 5px;
+  color: #d8b47a;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(65px, 7vw, 105px);
+  line-height: 0.9;
+  font-weight: 500;
+  color: #fffaf2;
+}
+
+.hero h1 span {
+  font-family: 'Allura', cursive;
+  color: #d8b47a;
+}
+
+.hero-description {
+  max-width: 430px;
+  color: #c5bdb2;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.5;
+  margin: 35px 0;
+}
+
+.shop-button {
+  display: inline-block;
+  background: #d8b47a;
+  color: #17120d;
+  padding: 17px 32px;
+  border-radius: 40px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.shop-button:hover {
+  background: #f0d4a4;
+  transform: translateY(-4px);
+}
+
+.hero-image {
+  width: 53%;
+  height: calc(100vh - 85px);
+  min-height: 600px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.collection {
+  text-align: center;
+  padding: 100px 20px;
+  background: #f3ede3;
+  color: #211c17;
+}
+
+.collection p {
+  color: #a47e4e;
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+
+.collection h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  margin: 18px 0;
+}
+
+.collection span {
+  color: #777;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    flex-direction: column;
+    padding-top: 75px;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 60px 7% 40px;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 500px;
+    min-height: 0;
+  }
+
+  .hero h1 {
+    font-size: 70px;
+  }
+}
